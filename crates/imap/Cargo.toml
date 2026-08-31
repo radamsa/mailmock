@@ -1,0 +1,13 @@
+[package]
+name = "imap"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+mailcore = { path = "../mailcore" }
+protocol = { path = "../protocol" }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

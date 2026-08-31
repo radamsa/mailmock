@@ -1,0 +1,25 @@
+[package]
+name = "mailmock"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+mailcore = { path = "../mailcore" }
+storage = { path = "../storage" }
+auth = { path = "../auth" }
+protocol = { path = "../protocol" }
+smtp = { path = "../smtp" }
+imap = { path = "../imap" }
+pop3 = { path = "../pop3" }
+webdav = { path = "../webdav" }
+caldav = { path = "../caldav" }
+debug-api = { path = "../debug-api" }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+thiserror = { workspace = true }

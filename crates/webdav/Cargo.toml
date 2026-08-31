@@ -1,0 +1,11 @@
+[package]
+name = "webdav"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+mailcore = { path = "../mailcore" }
+thiserror = { workspace = true }
+tracing = { workspace = true }

@@ -1,0 +1,11 @@
+[package]
+name = "pop3"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+mailcore = { path = "../mailcore" }
+protocol = { path = "../protocol" }
+thiserror = { workspace = true }

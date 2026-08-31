@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mailcore",
+    "crates/storage",
+    "crates/auth",
+    "crates/protocol",
+    "crates/smtp",
+    "crates/imap",
+    "crates/pop3",
+    "crates/webdav",
+    "crates/caldav",
+    "crates/debug-api",
+    "crates/testkit",
+    "crates/mailmock",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.79"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+sha2 = "0.10"
+base64 = "0.22"
+bytes = "1"
+chrono = { version = "0.4", features = ["serde"] }
+
+[profile.release]
+lto = true

@@ -1,0 +1,12 @@
+[package]
+name = "smtp"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+mailcore = { path = "../mailcore" }
+protocol = { path = "../protocol" }
+thiserror = { workspace = true }
+tracing = { workspace = true }
